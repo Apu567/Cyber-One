@@ -1,0 +1,8 @@
+{
+  "name": "Remix: CyberOne",
+  "description": "Professional photo editing \u0026 retouching services. High quality, fast delivery and affordable price.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
